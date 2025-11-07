@@ -1,0 +1,192 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background:#000;
+    background-size: cover;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    overflow-x: hidden;
+    
+}
+
+.quiz-container {
+    
+    max-width: 800px;
+    background: rgba(10, 10, 20, 0.9);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+    border: 2px solid #e62429;
+    z-index: 5;
+    position: relative;
+
+}
+
+h1 {
+
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e62429;
+    text-shadow: 2px 2px 8px #001f54;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.quiz-top-image {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(230, 36, 41, 0.4);
+    border: 2px solid #0057b8;
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+.answers label {
+    display: block;
+    background: rgba(0, 23, 48, 0.8);
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.answers label:hover {
+    background: rgba(230, 36, 41, 0.9);
+    border: 1px solid #0057b8;
+    transform: translateY(-2px);
+}
+
+button {
+    background: linear-gradient(90deg, #e62429, #0057b8);
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    display: block;
+    margin: 20px auto;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 0 10px rgba(230, 36, 41, 0.4);
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ff3030, #0072e5);
+    box-shadow: 0 0 15px rgba(230, 36, 41, 0.6);
+}
+
+.resultado-card {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #0057b8;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    animation: fadeIn 0.6s ease;
+    box-shadow: 0 0 25px rgba(230, 36, 41, 0.4);
+}
+
+.resultado-card img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid #e62429;
+}
+
+.resultado-card h2 {
+    color: #e62429;
+    margin: 10px 0;
+    font-size: 24px;
+    text-shadow: 1px 1px 5px #0057b8;
+}
+
+.resultado-card p {
+    color: #f1f1f1;
+    font-size: 16px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gif-left,
+.gif-right {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2; 
+    pointer-events: none; 
+    opacity: 0.9;
+}
+
+.gif-left img,
+.gif-right img {
+    width: 400px;
+}
+
+.gif-left {
+    left: 20px;
+}
+
+.gif-right {
+    right: 20px;
+}
+
+.gif-right img {
+    transform: scaleX(-1);
+}
+
+#splash-container {
+  max-width: 800px;
+  background: rgba(10, 10, 20, 0.9);
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+  border: 2px solid #e62429;
+  z-index: 5;
+  position: relative;
+  text-align: center;
+  animation: fadeIn 0.6s ease; 
+}
+
+.splash-image {
+  width: 100%;
+  max-width: 300px; 
+  margin: 0 auto 10px;
+  border-radius: 12px;
+}
+
+#splash-container h1 {
+  color: #e62429;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px #001f54;
+}
+
+#splash-container p {
+  font-size: 1.1rem;
+  color: #f1f1f1;
+  margin-bottom: 25px;
+}
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Qual Aranha você seria?</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <div id="splash-container">
+    <img src="imagens/Simboloaranha.gif  " alt="Logo Aranha" class="splash-image">
+    <h1>Você está pronto?</h1>
+    <p>Descubra qual Aranha do Aranhaverso você realmente é.</p>
+    <button id="startButton">Iniciar Quiz</button>
+  </div>
+
+
+  <div class="gif-left">
+    <img src="imagens/Gif Gwen Esquerda.gif" alt="Homem-Aranha Esquerda">
+  </div>
+  <div class="gif-right">
+    <img src="imagens/Spider Man Sticker by Spider-Man Across The Spider-Verse.gif" alt="Homem-Aranha Direita">
+  </div>
+
+  <div class="quiz-container" style="display:none;">
+    <h1>Qual <span class="highlight">Aranha</span> você seria?</h1>
+    <img src="imagens/Miles Morales Marvel GIF by Sony Pictures Animation.gif" class="quiz-top-image" alt="Homem-Aranha">
+    
+    <form id="quizForm">
+      <div id="questions"></div>
+      <button type="submit">Descubrir meu Aranha</button>
+    </form>
+    
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
